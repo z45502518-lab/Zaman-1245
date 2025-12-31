@@ -64,7 +64,7 @@ type Action =
   | { type: 'ADD_LEDGER_ENTRY'; payload: Omit<LedgerEntry, 'id' | 'date'> }
   | { type: 'UPDATE_LEDGER_ENTRY'; payload: LedgerEntry }
   | { type: 'DELETE_LEDGER_ENTRY'; payload: string }
-  | { type: 'ADD_NOTEBOOK_ENTRY'; payload: Omit<NotebookEntry, 'id' | 'date'> }
+  | { type: 'ADD_NOTEBOOK_ENTRY'; payload: Omit<NotebookEntry, 'id'> }
   | { type: 'DELETE_NOTEBOOK_ENTRY'; payload: string }
   | { type: 'UPDATE_SECURITY'; payload: { adminPin: string; staffPin: string } }
   | { type: 'UPDATE_PREFERENCES'; payload: { allowNegativeStock: boolean; showProfitOnPOS: boolean; hideOutOfStockInPOS: boolean; hideUnpricedInPOS: boolean; lowStockThreshold: number } }
@@ -833,7 +833,7 @@ const storeReducer = (state: State, action: Action): State => {
     case 'ADD_LEDGER_ENTRY': return { ...state, ledger: [{ ...action.payload, id: Math.random().toString(36).substr(2, 9), date: new Date().toISOString() }, ...state.ledger] };
     case 'UPDATE_LEDGER_ENTRY': return { ...state, ledger: state.ledger.map(l => l.id === action.payload.id ? action.payload : l) };
     case 'DELETE_LEDGER_ENTRY': return { ...state, ledger: state.ledger.filter(l => l.id !== action.payload) };
-    case 'ADD_NOTEBOOK_ENTRY': return { ...state, notebook: [{ ...action.payload, id: Math.random().toString(36).substr(2, 9), date: new Date().toISOString() }, ...state.notebook] };
+    case 'ADD_NOTEBOOK_ENTRY': return { ...state, notebook: [{ ...action.payload, id: Math.random().toString(36).substr(2, 9) }, ...state.notebook] };
     case 'DELETE_NOTEBOOK_ENTRY': return { ...state, notebook: state.notebook.filter(n => n.id !== action.payload) };
     case 'CLEAR_SALES': return { ...state, orders: [], ledger: [] };
     case 'RESET_PRODUCT_VALUES': return { ...state, products: state.products.map(p => ({ ...p, stock: 0, costPrice: 0, price: 0, profitMargin: 0 })) };

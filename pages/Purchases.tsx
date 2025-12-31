@@ -514,7 +514,7 @@ export const Purchases = () => {
                                     {/* COST */}
                                     <td className="px-2 py-3 text-center align-middle">
                                         <input 
-                                            ref={(el) => tableInputRefs.current[item.tempId]['costPrice'] = el}
+                                            ref={(el) => { tableInputRefs.current[item.tempId]['costPrice'] = el; }}
                                             type="number"
                                             value={item.costPrice}
                                             onChange={(e) => updateTempItem(item.tempId, 'costPrice', Number(e.target.value))}
@@ -528,7 +528,7 @@ export const Purchases = () => {
                                     <td className="px-2 py-3 text-center align-middle">
                                         <div className="relative">
                                             <input 
-                                                ref={(el) => tableInputRefs.current[item.tempId]['taxAmount'] = el}
+                                                ref={(el) => { tableInputRefs.current[item.tempId]['taxAmount'] = el; }}
                                                 type="number"
                                                 value={item.taxAmount}
                                                 onChange={(e) => updateTempItem(item.tempId, 'taxAmount', Number(e.target.value))}
@@ -542,7 +542,7 @@ export const Purchases = () => {
                                     {/* SELL PRICE */}
                                     <td className="px-2 py-3 text-center align-middle">
                                         <input 
-                                            ref={(el) => tableInputRefs.current[item.tempId]['salePrice'] = el}
+                                            ref={(el) => { tableInputRefs.current[item.tempId]['salePrice'] = el; }}
                                             type="number"
                                             value={item.salePrice}
                                             onChange={(e) => updateTempItem(item.tempId, 'salePrice', Number(e.target.value))}
