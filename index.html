@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danial POS</title>
+    
+    <!-- Local Dev Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Sandbox Tailwind (Remove this line when running locally if you run 'npm install') -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Sandbox Config (Remove this block when running locally) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: '#3B82F6',
+              secondary: '#10B981',
+              background: '#F7F7F9',
+              surface: '#FFFFFF',
+              text: {
+                main: '#1F2937',
+                muted: '#6B7280',
+              },
+              border: '#E5E7EB'
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Sandbox Styles (Remove when running locally) -->
+    <style>
+      body {
+        background-color: #F7F7F9;
+        color: #1F2937;
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #CBD5E1;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94A3B8;
+      }
+    </style>
+
+    <!-- Sandbox Imports (Remove when running locally) -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "vite": "https://aistudiocdn.com/vite@^7.2.2",
+    "express": "https://aistudiocdn.com/express@^5.1.0",
+    "cors": "https://aistudiocdn.com/cors@^2.8.5",
+    "fs": "https://aistudiocdn.com/fs@^0.0.1-security",
+    "url": "https://aistudiocdn.com/url@^0.11.4",
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "perf_hooks": "https://aistudiocdn.com/perf_hooks@^0.0.1",
+    "multer": "https://aistudiocdn.com/multer@^2.0.2",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1",
+    "jspdf-autotable": "https://aistudiocdn.com/jspdf-autotable@^3.8.2"
+  }
+}
+</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- SANDBOX ENTRY (Comment this out for local run) -->
+    <script type="module" src="/index.tsx"></script>
+
+    <!-- LOCAL ENTRY (Uncomment this for local run) -->
+    <!-- <script type="module" src="/src/main.tsx"></script> -->
+  </body>
+</html>
